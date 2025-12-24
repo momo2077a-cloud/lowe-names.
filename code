@@ -1,0 +1,14 @@
+name_list = ["reza","Ahmad","amir","taha"]
+
+
+def get_short_name(names):
+    lower_name = []
+    for name in names:
+        if name[0].islower():
+            lower_name.append(name)
+    return lower_name
+
+
+
+
+print(get_short_name(name_list))
